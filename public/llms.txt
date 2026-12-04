@@ -1,12 +1,12 @@
-# Massage Amma Chambéry
+# Massage Amma Lyon
 
-> Praticien certifié en massage Amma assis dédié exclusivement aux entreprises à Chambéry et en Savoie. Interventions sur chaise ergonomique, habillé et sans huile, pour bureaux, séminaires et événements professionnels (matériel entièrement fourni).
+> Praticien certifié en massage Amma assis dédié exclusivement aux entreprises à Lyon, dans ses quartiers. Interventions sur chaise ergonomique, habillé et sans huile, pour bureaux, séminaires et événements professionnels (matériel entièrement fourni).
 
 ## Informations clés
 
 - **Activité :** Massage Amma assis en entreprise (bien-être au travail / QVCT)
 - **Public cible :** Uniquement les entreprises et équipes professionnelles (B2B)
-- **Zone d'intervention :** Chambéry, Savoie et sa région
+- **Zone d'intervention :** Lyon et ses différents quartiers
 - **Format des séances :** 15, 20 ou 30 minutes, pratiqué habillé sur chaise ergonomique
 - **Disponibilité :** Sur rendez-vous et sur devis (réponse sous 48 heures)
 - **Contact e-mail :** contact.danielmassage@gmail.com
@@ -19,13 +19,13 @@
 
 ## Sections du site
 
-- [Accueil](https://massage-amma-chambery.com/): Présentation générale du massage Amma assis en entreprise à Chambéry.
-- [Le Massage Amma](https://massage-amma-chambery.com/#le-massage): Origine, bienfaits sur le stress et la fatigue, et avantages du Amma assis au bureau.
-- [Formules et Tarifs](https://massage-amma-chambery.com/#tarifs): Détail des formules Journée Unique, Formule Régulière et Offre sur mesure.
-- [Demander un devis / Réservation](https://massage-amma-chambery.com/#reservation): Formulaire de demande de devis personnalisé sous 48 heures.
-- [Politique de confidentialité](https://massage-amma-chambery.com/#politique-de-confidentialite): Informations RGPD, traitement des données et gestion des cookies.
+- [Accueil](https://massage-amma-lyon.com/): Présentation générale du massage Amma assis en entreprise à Lyon, dans ses quartiers.
+- [Le Massage Amma](https://massage-amma-lyon.com/#le-massage): Origine, bienfaits sur le stress et la fatigue, et avantages du Amma assis au bureau.
+- [Formules et Tarifs](https://massage-amma-lyon.com/#tarifs): Détail des formules Journée Unique, Formule Régulière et Offre sur mesure.
+- [Demander un devis / Réservation](https://massage-amma-lyon.com/#reservation): Formulaire de demande de devis personnalisé sous 48 heures.
+- [Politique de confidentialité](https://massage-amma-lyon.com/#politique-de-confidentialite): Informations RGPD, traitement des données et gestion des cookies.
 
 ## Ressources techniques
 
-- [Plan du site (Sitemap)](https://massage-amma-chambery.com/sitemap.xml): Liste canonique des URLs du site.
-- [Règles d'exploration (robots.txt)](https://massage-amma-chambery.com/robots.txt): Directives d'accès et signaux d'utilisation du contenu.
+- [Plan du site (Sitemap)](https://massage-amma-lyon.com/sitemap.xml): Liste canonique des URLs du site.
+- [Règles d'exploration (robots.txt)](https://massage-amma-lyon.com/robots.txt): Directives d'accès et signaux d'utilisation du contenu.

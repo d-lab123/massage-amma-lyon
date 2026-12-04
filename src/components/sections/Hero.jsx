@@ -8,7 +8,7 @@ const Hero = () => {
       <div className="absolute inset-0 z-0">
         <img 
           src="/hero-massage.webp" 
-          alt="Massage Amma assis" 
+          alt="Massage Amma assis en entreprise à Lyon" 
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-white/60 backdrop-blur-[2px]" />
@@ -21,16 +21,16 @@ const Hero = () => {
           transition={{ duration: 1, ease: "easeOut" }}
         >
           <span className="inline-block px-4 py-1 mb-6 text-xs font-semibold tracking-widest text-secondary uppercase bg-secondary/5 border border-secondary/10 rounded-full">
-            Pour vos employés
+            Bien-être en entreprise
           </span>
           <h1 className="text-5xl md:text-7xl font-serif font-light text-gray-900 mb-8 leading-tight">
             Massage Amma <br /> 
-            <span className="italic text-secondary"> Chambéry  </span>
+            <span className="italic text-secondary"> Lyon </span>
           </h1>
           <p className="max-w-2xl mx-auto text-lg md:text-xl text-gray-800 mb-10 font-light leading-relaxed">
-            Offrez à vos collaborateurs et à vous-même une parenthèse de sérénité.
+            Accordez à vos équipes une véritable pause de relâchement directement dans vos locaux lyonnais.
              <br className="hidden md:block" />
-            Une solution bien-être sur mesure pour libérer les tensions, réduire le stress et redynamiser vos équipes au cœur de leur journée.
+            Une approche bien-être sur mesure pour dissiper les tensions, apaiser la pression quotidienne et redonner de l'élan à vos journées de travail.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <motion.a

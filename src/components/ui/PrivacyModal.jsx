@@ -56,7 +56,7 @@ const PrivacyModal = ({ isOpen, onClose }) => {
                 </div>
                 <div>
                   <h3 className="text-xl font-serif text-gray-900">Politique de Confidentialité</h3>
-                  <p className="text-xs text-gray-500">Massage Amma Chambéry • Conforme RGPD</p>
+                  <p className="text-xs text-gray-500">Massage Amma Lyon • Conforme RGPD</p>
                 </div>
               </div>
               <button
@@ -73,7 +73,7 @@ const PrivacyModal = ({ isOpen, onClose }) => {
               <section>
                 <h4 className="text-base font-semibold text-gray-900 mb-2 font-serif">1. Responsable du traitement</h4>
                 <p>
-                  Le présent site est édité par <strong>Massage Amma Chambéry</strong> (Daniel Quenard), praticien certifié en massage Amma assis, intervenant à Chambéry et en région Auvergne-Rhône-Alpes.
+                  Le présent site est édité par <strong>Massage Amma Lyon</strong> (Daniel Quenard), praticien certifié en massage Amma assis, intervenant à Lyon, dans ses quartiers et en région Auvergne-Rhône-Alpes.
                 </p>
                 <p className="mt-1">
                   Contact pour toute question relative à vos données : <span className="font-medium text-secondary">contact.danielmassage@gmail.com</span> (ou via le formulaire de contact du site).

@@ -2,4 +2,4 @@ User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 
-Sitemap: https://massage-amma-chambery.com/sitemap.xml
+Sitemap: https://massage-amma-lyon.com/sitemap.xml

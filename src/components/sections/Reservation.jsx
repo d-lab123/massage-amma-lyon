@@ -43,7 +43,7 @@ const Reservation = ({ selectedFormula }) => {
     navigator.modelContext.registerTool({
       name: toolName,
       description:
-        "Pré-remplit le formulaire de demande de devis sous 48h pour une séance de massage Amma assis en entreprise à Chambéry et en Savoie (sans l'envoyer automatiquement).",
+        "Pré-remplit le formulaire de demande de devis sous 48h pour une séance de massage Amma assis en entreprise à Lyon, dans ses quartiers (sans l'envoyer automatiquement).",
       inputSchema: {
         type: 'object',
         properties: {
@@ -51,7 +51,7 @@ const Reservation = ({ selectedFormula }) => {
           fullName: { type: 'string', description: 'Nom complet du contact' },
           email: { type: 'string', description: 'Adresse e-mail professionnelle' },
           phone: { type: 'string', description: 'Numéro de téléphone' },
-          address: { type: 'string', description: "Adresse d'intervention souhaitée (facultatif)" },
+          address: { type: 'string', description: "Adresse et ville d'intervention souhaitées" },
           parking: {
             type: 'string',
             enum: ['oui', 'non', 'autre'],
@@ -59,7 +59,7 @@ const Reservation = ({ selectedFormula }) => {
           },
           message: { type: 'string', description: 'Formule souhaitée, date, nombre de participants ou précisions' }
         },
-        required: ['society', 'fullName', 'email', 'phone']
+        required: ['society', 'fullName', 'email', 'phone', 'address']
       },
       execute: async (args = {}) => {
         setFormData((prev) => ({
@@ -160,18 +160,18 @@ const Reservation = ({ selectedFormula }) => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="bg-secondary rounded-[3rem] overflow-hidden shadow-2xl flex flex-col lg:flex-row">
           <div className="lg:w-1/2 p-12 md:p-16 text-white">
-            <h2 className="text-3xl md:text-4xl font-serif mb-8">Réservez votre instant de sérénité</h2>
+            <h2 className="text-3xl md:text-4xl font-serif mb-8">Organisez votre séance bien-être à Lyon</h2>
             <p className="text-white/80 text-lg mb-12 font-light">
-               Prêt à prendre soin de vos équipes ? Contactez-moi pour planifier votre séance à Chambéry et ses environs.
+               Prêt à prendre soin de vos équipes ? Contactez-moi pour planifier votre séance à Lyon, dans ses quartiers.
             </p>
             
             <div className="space-y-6">
               {[
-                "Praticable partout en entreprise (bureau, salle de réunion, événement professionnel)",
-                "Se pratique habillé sur chaise ergonomique",
-                "Efficacité sur le stress et la fatigue",
-                "Format court et adaptable à votre emploi du temps",
-                "Un moment de partage et de détente qui renforce la cohésion d'équipe"
+                "Intervention directe dans vos bureaux à Lyon (salle de réunion, espace calme, événement)",
+                "Massage assis habillé, sans huile, sur chaise ergonomique fournie",
+                "Soulagement ciblé du dos, des épaules, de la nuque et de la fatigue mentale",
+                "Durées souples (15, 20 ou 30 min) adaptées au planning de chaque collaborateur",
+                "Réponse et devis personnalisé transmis sous 48 heures"
               ].map((benefit, i) => (
                 <div key={i} className="flex items-start gap-4">
                   <div className="mt-1 w-5 h-5 bg-white/10 rounded-full flex items-center justify-center shrink-0">
@@ -190,7 +190,7 @@ const Reservation = ({ selectedFormula }) => {
               onSubmit={handleSubmit}
               className="space-y-6"
               toolname="preparer_devis_massage_amma"
-              tooldescription="Pré-remplit le formulaire de demande de devis sous 48h pour une intervention de massage Amma assis en entreprise à Chambéry et en Savoie. L'utilisateur vérifie puis clique sur Envoyer."
+              tooldescription="Pré-remplit le formulaire de demande de devis sous 48h pour une intervention de massage Amma assis en entreprise à Lyon, dans ses quartiers. L'utilisateur vérifie puis clique sur Envoyer."
             >
               {/* Ligne 1 : Société & Nom Complet */}
               <div className="grid grid-cols-2 gap-6">
@@ -263,7 +263,8 @@ const Reservation = ({ selectedFormula }) => {
                     value={formData.address}
                     onChange={handleChange}
                     className="w-full px-4 py-3 bg-primary/50 border-none rounded-xl focus:ring-2 focus:ring-secondary/20 outline-none" 
-                    placeholder="Votre adresse" 
+                    required
+                    placeholder="Adresse et ville *"
                   />
                 </div>
                 <div className="space-y-2">

@@ -9,11 +9,11 @@ const TarifsPro = ({ onSelectFormula }) => {
       price: "520 €",
       tax: "HT / jour",
       features: [
-        "1 journée d'intervention (5h de présence)",
-        "Votre praticien unique certifié (qualité et confiance constantes)",
+        "1 journée complète sur site (5h d'intervention)",
+        "Un seul praticien certifié pour une qualité constante",
         (
           <span key="planning-1" className="block">
-            Planning modulable au choix de l'entreprise :
+            Créneaux ajustables selon votre organisation :
             <span className="block pl-4 mt-1.5 space-y-1 text-xs text-gray-400">
               <span className="block">•  séances de 15 min</span>
               <span className="block">•  séances de 20 min</span>
@@ -28,11 +28,11 @@ const TarifsPro = ({ onSelectFormula }) => {
       price: "480 €",
       tax: "HT / jour",
       features: [
-        "Engagement de 12 journées par an (1 jour / mois)",
-        "Le même praticien chaque mois (pour créer un rituel bien-être avec vos équipes)",
+        "Forfait annuel de 12 journées (1 passage par mois)",
+        "Le même praticien dédié chaque mois pour instaurer un rendez-vous QVCT durable",
         (
           <span key="planning-2" className="block">
-            Planning modulable au choix de l'entreprise :
+            Créneaux ajustables selon votre organisation :
             <span className="block pl-4 mt-1.5 space-y-1 text-xs text-gray-400">
               <span className="block">•  séances de 15 min</span>
               <span className="block">•  séances de 20 min</span>
@@ -56,9 +56,9 @@ const TarifsPro = ({ onSelectFormula }) => {
               <Calendar className="text-accent" size={24} />
             </div>
             <div>
-              <h3 className="font-bold text-gray-900 mb-2">Une proposition sur mesure</h3>
+              <h3 className="font-bold text-gray-900 mb-2">Des interventions flexibles</h3>
               <div className="text-sm text-gray-600 leading-relaxed">
-                 <p>Votre entreprise est présente sur plusieurs sites ? <br></br> Je m'adapte Selon vos contraintes et besoins.</p>
+                 <p>Votre entreprise dispose de plusieurs bureaux à Lyon ? <br></br> J'organise les créneaux selon vos contraintes et vos besoins.</p>
               </div>
             </div>
           </div>
@@ -67,9 +67,9 @@ const TarifsPro = ({ onSelectFormula }) => {
               <Package className="text-accent" size={24} />
             </div>
             <div>
-              <h3 className="font-bold text-gray-900 mb-2">L'apport de tout le matériel nécessaire</h3>
+              <h3 className="font-bold text-gray-900 mb-2">Zéro logistique pour vos équipes</h3>
               <p className="text-sm text-gray-600 leading-relaxed">
-                Je me déplace avec tout l'équipement nécessaire et mon principal outil de travail : mes mains.
+                J'interviens dans vos locaux avec la chaise ergonomique, les protections hygiéniques et mon essentiel : mon savoir-faire manuel.
               </p>
             </div>
           </div>
@@ -125,10 +125,7 @@ const TarifsPro = ({ onSelectFormula }) => {
         >
           <h3 className="text-xl font-bold text-gray-800 mb-4">Offre sur mesure.</h3>
           <p className="text-sm text-gray-500 leading-relaxed mb-8 max-w-lg">
-             Pas besoin d'une journée entière ? Profitez d'une formule sur quelques heures ou sur des créneaux ciblés. 
-             Je m'adapte à vos contraintes d'emploi du temps pour offrir une pause bien-être ajustée à vos équipes.
-            
-           
+            Vous souhaitez une intervention plus courte ou pour un temps fort (séminaire, semaine QVCT) ? Nous définissons ensemble un format sur quelques heures ou créneaux ciblés, calé sur le rythme de vos collaborateurs.
           </p>
           <a 
             href="#reservation"

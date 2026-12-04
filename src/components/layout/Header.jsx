@@ -18,7 +18,7 @@ const Header = () => {
         <div className="flex justify-between items-center">
           <div className="flex-shrink-0">
             <a href="#" className={`text-lg sm:text-xl font-serif font-bold transition-colors ${isScrolled ? 'text-secondary' : 'text-gray-900'}`}>
-              Massage Amma Chambéry
+              Massage Amma Lyon
             </a>
           </div>
 
