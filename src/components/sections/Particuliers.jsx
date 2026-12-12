@@ -9,7 +9,7 @@ const TarifsPro = ({ onSelectFormula }) => {
       price: "520 €",
       tax: "HT / jour",
       features: [
-        "1 journée complète sur site (5h d'intervention)",
+        "1 journée complète sur site ",
         "Un seul praticien certifié pour une qualité constante",
         (
           <span key="planning-1" className="block">
