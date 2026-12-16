@@ -2,6 +2,22 @@ import React, { useState, useEffect } from 'react';
 import { Mail, Phone, MapPin } from 'lucide-react';
 
 const FORMULA_PREFIX = 'Bonjour, je souhaite recevoir un devis pour : ';
+const GOOGLE_ADS_CONVERSION_ID = 'AW-18553339337/bmfnCJrBuLYdEMn79Y5F';
+const GA4_MEASUREMENT_ID = 'G-K9GX8P15XE';
+
+const formatPhoneE164 = (rawPhone) => {
+  if (!rawPhone) return '';
+  const cleaned = rawPhone.replace(/[^\d+]/g, '');
+  if (cleaned.startsWith('+')) return /^\+\d{8,15}$/.test(cleaned) ? cleaned : '';
+  if (cleaned.startsWith('00')) {
+    const intl = `+${cleaned.slice(2)}`;
+    return /^\+\d{8,15}$/.test(intl) ? intl : '';
+  }
+  if (/^0[1-9]\d{8}$/.test(cleaned)) {
+    return `+33${cleaned.slice(1)}`;
+  }
+  return '';
+};
 
 const Reservation = ({ selectedFormula }) => {
   const [formData, setFormData] = useState({
@@ -127,13 +143,37 @@ const Reservation = ({ selectedFormula }) => {
       if (response.ok) {
         setSubmitStatus('success');
 
-        // Suivi de conversion Google Ads (Envoi de formulaire de lead)
-        if (typeof window !== 'undefined' && typeof window.gtag === 'function') {
+        const isLocalhost =
+          typeof window !== 'undefined' &&
+          ['localhost', '127.0.0.1'].includes(window.location.hostname);
+
+        // Suivi de conversion Google Ads & GA4 (uniquement en production après succès n8n)
+        if (!isLocalhost && typeof window !== 'undefined' && typeof window.gtag === 'function') {
+          const normalizedEmail = formData.email.trim().toLowerCase();
+          const normalizedPhone = formatPhoneE164(formData.phone);
+          const userData = {};
+          if (normalizedEmail) userData.email = normalizedEmail;
+          if (normalizedPhone) userData.phone_number = normalizedPhone;
+          if (Object.keys(userData).length > 0) {
+            window.gtag('set', 'user_data', userData);
+          }
+
+          const transactionId = `lead_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
+
           window.gtag('event', 'conversion', {
-            send_to: 'AW-18553339337/bmfnCJrBuLYdEMn79Y5F',
+            send_to: GOOGLE_ADS_CONVERSION_ID,
             value: 1.0,
-            currency: 'EUR'
+            currency: 'EUR',
+            transaction_id: transactionId
           });
+
+          if (GA4_MEASUREMENT_ID) {
+            window.gtag('event', 'generate_lead', {
+              send_to: GA4_MEASUREMENT_ID,
+              value: 1.0,
+              currency: 'EUR'
+            });
+          }
         }
         setFormData({
           society: '',

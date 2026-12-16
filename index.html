@@ -1,17 +1,38 @@
 <!doctype html>
 <html lang="fr">
   <head>
-    <!-- Bandeau de consentement Cookiebot -->
-    <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="5c35519b-633e-4d5c-9982-b9cc1ecdae2b" data-blockingmode="auto" type="text/javascript"></script>
-
-    <!-- Google tag (gtag.js) - Google Ads -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18553339337"></script>
-    <script>
+    <!-- 1. Google Consent Mode v2 (par défaut : refusé avant consentement Cookiebot) -->
+    <script data-cookieconsent="ignore">
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'AW-18553339337');
+      window.gtag = gtag;
+      gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'analytics_storage': 'denied',
+        'functionality_storage': 'denied',
+        'personalization_storage': 'denied',
+        'security_storage': 'granted',
+        'wait_for_update': 500
+      });
+      gtag('set', 'ads_data_redaction', true);
+      gtag('set', 'url_passthrough', true);
     </script>
+
+    <!-- 2. Google tag (gtag.js) - Google Ads (commun) & GA4 Lyon -->
+    <script data-cookieconsent="ignore" async src="https://www.googletagmanager.com/gtag/js?id=AW-18553339337"></script>
+    <script data-cookieconsent="ignore">
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      window.gtag = gtag;
+      gtag('js', new Date());
+      gtag('config', 'AW-18553339337', { 'allow_enhanced_conversions': true });
+      gtag('config', 'G-K9GX8P15XE');
+    </script>
+
+    <!-- 3. Bandeau de consentement Cookiebot -->
+    <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="5c35519b-633e-4d5c-9982-b9cc1ecdae2b" data-blockingmode="auto" type="text/javascript"></script>
     <!-- Emplacement prévu pour futurs scripts tiers (ex. GA4, LinkedIn Insight Tag) -->
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" href="/favicon.png?v=2" />
